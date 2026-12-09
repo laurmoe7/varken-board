@@ -1,6 +1,6 @@
 # Varken board
 
-_Updated 2026-12-09T18:55:33.673Z_
+_Updated 2026-12-09T18:58:04.794Z_
 
 ## 🐹 Pet Shopper (https://github.com/laurmoe7/pet-shopper)
 
@@ -155,6 +155,8 @@ _6 done._
 
 - [ ] 💡 **add way to roll for spell resistance** _(Pathfinder)_ _(doing)_ `mxghme4h5adwc`
 - [ ] 💡 **add checkbox for crit damage on damage rolls. talk it out first** _(Pathfinder)_ _(doing)_ `mxgh3nz9b1ku7`
+- [ ] 💡 **add padding between these 2 chips** _(Pathfinder)_ `mxghqj2l92m2r`
+  - images: images/mxghqi0o8ilfx.jpg
 - [ ] 💡 **exp numbers did not get exported properly?** _(Pathfinder)_ `mvikqbrnnxrw3`
 - [ ] 💡 **additional support for 3rd party publishers** _(medium)_ _(Pathfinder)_ `muxujlnznx4aw`
   > such as everyman gaming llc, and paizo fans united. if something is 3rd party, mark it as such. examples include: shifting mind racial trait for kitsune, salawaan kitsune subrace. if a sheet already has these things filled in in a custom field, convert it to be a normal field like everything else.
