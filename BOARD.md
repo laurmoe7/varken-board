@@ -1,6 +1,6 @@
 # Varken board
 
-_Updated 2026-12-09T19:39:45.169Z_
+_Updated 2026-12-09T19:41:13.513Z_
 
 ## 🐹 Pet Shopper (https://github.com/laurmoe7/pet-shopper)
 
@@ -153,6 +153,7 @@ _6 done._
 
 ### Soon
 
+- [ ] 💡 **when a weapon has a modifier, such as keen, and it is a plus +1 as it has to be, don't upgrade it to a +2. it should be +1 keen** _(Pathfinder)_ `mxgja1urauqp7`
 - [ ] 💡 **add the "add weapon" menu to the inventory as well.** _(Pathfinder)_ `mxgj862wpoz0n`
   > there is some modifiers that are missing, such as silver. check on this.
 - [ ] 💡 **exp numbers did not get exported properly?** _(Pathfinder)_ `mvikqbrnnxrw3`
