@@ -7234,7 +7234,7 @@
       "project": "pathfinder",
       "type": "idea",
       "priority": "soon",
-      "status": "open",
+      "status": "doing",
       "title": "add way to roll for spell resistance",
       "notes": "",
       "build": "",
@@ -7245,7 +7245,7 @@
       "gallery": false,
       "slot": "",
       "created": 1796842484225,
-      "updated": 1796842507073
+      "updated": 1796842521109
     }
   ],
   "notes": [
