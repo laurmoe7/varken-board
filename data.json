@@ -7290,7 +7290,7 @@
       "project": "pathfinder",
       "type": "idea",
       "priority": "soon",
-      "status": "open",
+      "status": "doing",
       "title": "make it so clicking cookie's speech bubble makes go away, but he flips you off",
       "notes": "",
       "build": "",
@@ -7301,7 +7301,7 @@
       "gallery": false,
       "slot": "",
       "created": 1796842838814,
-      "updated": 1796842838814
+      "updated": 1796843814687
     },
     {
       "id": "mxgi2enelmkag",
