@@ -7284,6 +7284,24 @@
       "slot": "",
       "created": 1796842820408,
       "updated": 1796842820408
+    },
+    {
+      "id": "mxghtzq61mmuv",
+      "project": "pathfinder",
+      "type": "idea",
+      "priority": "soon",
+      "status": "open",
+      "title": "make it so clicking cookie's speech bubble makes go away, but he flips you off",
+      "notes": "",
+      "build": "",
+      "effort": "",
+      "area": "pathfinder",
+      "doneAt": 0,
+      "images": [],
+      "gallery": false,
+      "slot": "",
+      "created": 1796842838814,
+      "updated": 1796842838814
     }
   ],
   "notes": [
