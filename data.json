@@ -7338,6 +7338,24 @@
       "slot": "",
       "created": 1796845179848,
       "updated": 1796845179848
+    },
+    {
+      "id": "mxgja1urauqp7",
+      "project": "pathfinder",
+      "type": "idea",
+      "priority": "soon",
+      "status": "open",
+      "title": "when a weapon has a modifier, such as keen, and it is a plus +1 as it has to be, don't upgrade it to a +2. it should be +1 keen",
+      "notes": "",
+      "build": "",
+      "effort": "",
+      "area": "pathfinder",
+      "doneAt": 0,
+      "images": [],
+      "gallery": false,
+      "slot": "",
+      "created": 1796845267683,
+      "updated": 1796845267683
     }
   ],
   "notes": [
