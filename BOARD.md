@@ -1,6 +1,6 @@
 # Varken board
 
-_Updated 2026-12-09T18:40:16.735Z_
+_Updated 2026-12-09T18:46:19.466Z_
 
 ## 🐹 Pet Shopper (https://github.com/laurmoe7/pet-shopper)
 
@@ -153,8 +153,6 @@ _6 done._
 
 ### Soon
 
-- [ ] 💡 **archetypes for animal companions** _(Pathfinder)_ _(doing)_ `mxgg3aqcve2im`
-  > https://www.d20pfsrd.com/classes/core-classes/druid/animal-companions/animal-companion-archetypes/
 - [ ] 💡 **add checkbox for crit damage on damage rolls. talk it out first** _(Pathfinder)_ `mxgh3nz9b1ku7`
 - [ ] 💡 **power attack buffs are applying to companions it should not apply to, when you use it for yourself** _(Pathfinder)_ `mwmle6jyfjcac`
 - [ ] 💡 **exp numbers did not get exported properly?** _(Pathfinder)_ `mvikqbrnnxrw3`
@@ -167,7 +165,7 @@ _6 done._
   > Not every spell: coverage is about 2,250 of the 2,900+ published. Feats, traits and archetypes stop at the Advanced Class Guide (2015), because that's where the free data source ends. Later books only contribute spells.
   > 
 
-_50 done._
+_51 done._
 
 ### Notes
 
