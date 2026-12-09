@@ -1,6 +1,6 @@
 # Varken board
 
-_Updated 2026-12-09T18:55:12.298Z_
+_Updated 2026-12-09T18:55:26.659Z_
 
 ## 🐹 Pet Shopper (https://github.com/laurmoe7/pet-shopper)
 
@@ -153,9 +153,8 @@ _6 done._
 
 ### Soon
 
+- [ ] 💡 **add way to roll for spell resistance** _(Pathfinder)_ _(doing)_ `mxghme4h5adwc`
 - [ ] 💡 **add checkbox for crit damage on damage rolls. talk it out first** _(Pathfinder)_ _(doing)_ `mxgh3nz9b1ku7`
-- [ ] 💡 **add way to roll for spell resistance** _(Pathfinder)_ `mxghme4h5adwc`
-- [ ] 💡 **power attack buffs are applying to companions it should not apply to, when you use it for yourself** _(Pathfinder)_ `mwmle6jyfjcac`
 - [ ] 💡 **exp numbers did not get exported properly?** _(Pathfinder)_ `mvikqbrnnxrw3`
 - [ ] 💡 **additional support for 3rd party publishers** _(medium)_ _(Pathfinder)_ `muxujlnznx4aw`
   > such as everyman gaming llc, and paizo fans united. if something is 3rd party, mark it as such. examples include: shifting mind racial trait for kitsune, salawaan kitsune subrace. if a sheet already has these things filled in in a custom field, convert it to be a normal field like everything else.
@@ -166,7 +165,7 @@ _6 done._
   > Not every spell: coverage is about 2,250 of the 2,900+ published. Feats, traits and archetypes stop at the Advanced Class Guide (2015), because that's where the free data source ends. Later books only contribute spells.
   > 
 
-_51 done._
+_52 done._
 
 ### Notes
 
