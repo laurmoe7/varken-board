@@ -7228,6 +7228,24 @@
       "slot": "",
       "created": 1796841610533,
       "updated": 1796842162273
+    },
+    {
+      "id": "mxghme4h5adwc",
+      "project": "pathfinder",
+      "type": "idea",
+      "priority": "soon",
+      "status": "open",
+      "title": "add way to see spell resistance",
+      "notes": "",
+      "build": "",
+      "effort": "",
+      "area": "pathfinder",
+      "doneAt": 0,
+      "images": [],
+      "gallery": false,
+      "slot": "",
+      "created": 1796842484225,
+      "updated": 1796842484225
     }
   ],
   "notes": [
