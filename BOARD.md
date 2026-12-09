@@ -1,6 +1,6 @@
 # Varken board
 
-_Updated 2026-12-09T19:48:56.940Z_
+_Updated 2026-12-09T19:54:07.164Z_
 
 ## 🐹 Pet Shopper (https://github.com/laurmoe7/pet-shopper)
 
@@ -153,9 +153,6 @@ _6 done._
 
 ### Soon
 
-- [ ] 💡 **when a weapon has a modifier, such as keen, and it is a plus +1 as it has to be, don't upgrade it to a +2. it should be +1 keen** _(Pathfinder)_ _(doing)_ `mxgja1urauqp7`
-- [ ] 💡 **add the "add weapon" menu to the inventory as well.** _(Pathfinder)_ _(doing)_ `mxgj862wpoz0n`
-  > there is some modifiers that are missing, such as silver. check on this.
 - [ ] 💡 **exp numbers did not get exported properly?** _(Pathfinder)_ `mvikqbrnnxrw3`
 - [ ] 💡 **additional support for 3rd party publishers** _(medium)_ _(Pathfinder)_ `muxujlnznx4aw`
   > such as everyman gaming llc, and paizo fans united. if something is 3rd party, mark it as such. examples include: shifting mind racial trait for kitsune, salawaan kitsune subrace. if a sheet already has these things filled in in a custom field, convert it to be a normal field like everything else.
@@ -166,7 +163,7 @@ _6 done._
   > Not every spell: coverage is about 2,250 of the 2,900+ published. Feats, traits and archetypes stop at the Advanced Class Guide (2015), because that's where the free data source ends. Later books only contribute spells.
   > 
 
-_58 done._
+_60 done._
 
 ### Notes
 
