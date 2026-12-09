@@ -1,6 +1,6 @@
 # Varken board
 
-_Updated 2026-12-09T19:07:16.756Z_
+_Updated 2026-12-09T19:16:25.322Z_
 
 ## 🐹 Pet Shopper (https://github.com/laurmoe7/pet-shopper)
 
@@ -153,8 +153,6 @@ _6 done._
 
 ### Soon
 
-- [ ] 💡 **add way to roll for spell resistance** _(Pathfinder)_ _(doing)_ `mxghme4h5adwc`
-- [ ] 💡 **add checkbox for crit damage on damage rolls. talk it out first** _(Pathfinder)_ _(doing)_ `mxgh3nz9b1ku7`
 - [ ] 💡 **add charge bonus to attacks** _(Pathfinder)_ `mxgi2enelmkag`
 - [ ] 💡 **make it so clicking cookie's speech bubble makes go away, but he flips you off** _(Pathfinder)_ `mxghtzq61mmuv`
 - [ ] 💡 **animation for cookie where you gives you a middle finger. his wing gets bigger, like it's getting closer to you** _(Pathfinder)_ `mxghtliwxc3fz`
@@ -170,7 +168,7 @@ _6 done._
   > Not every spell: coverage is about 2,250 of the 2,900+ published. Feats, traits and archetypes stop at the Advanced Class Guide (2015), because that's where the free data source ends. Later books only contribute spells.
   > 
 
-_52 done._
+_54 done._
 
 ### Notes
 
