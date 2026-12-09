@@ -1,6 +1,6 @@
 # Varken board
 
-_Updated 2026-12-09T18:58:04.794Z_
+_Updated 2026-12-09T19:00:26.153Z_
 
 ## 🐹 Pet Shopper (https://github.com/laurmoe7/pet-shopper)
 
@@ -155,6 +155,7 @@ _6 done._
 
 - [ ] 💡 **add way to roll for spell resistance** _(Pathfinder)_ _(doing)_ `mxghme4h5adwc`
 - [ ] 💡 **add checkbox for crit damage on damage rolls. talk it out first** _(Pathfinder)_ _(doing)_ `mxgh3nz9b1ku7`
+- [ ] 💡 **animation for cookie where you gives you a middle finger. his wing gets bigger, like it's getting closer to you** _(Pathfinder)_ `mxghtliwxc3fz`
 - [ ] 💡 **add padding between these 2 chips** _(Pathfinder)_ `mxghqj2l92m2r`
   - images: images/mxghqi0o8ilfx.jpg
 - [ ] 💡 **exp numbers did not get exported properly?** _(Pathfinder)_ `mvikqbrnnxrw3`
