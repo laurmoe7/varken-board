@@ -7198,7 +7198,7 @@
       "project": "pathfinder",
       "type": "idea",
       "priority": "soon",
-      "status": "open",
+      "status": "doing",
       "title": "archetypes for animal companions",
       "notes": "https://www.d20pfsrd.com/classes/core-classes/druid/animal-companions/animal-companion-archetypes/",
       "build": "",
@@ -7209,7 +7209,7 @@
       "gallery": false,
       "slot": "",
       "created": 1796839913748,
-      "updated": 1796839913748
+      "updated": 1796841105348
     }
   ],
   "notes": [
