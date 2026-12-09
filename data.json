@@ -7302,6 +7302,24 @@
       "slot": "",
       "created": 1796842838814,
       "updated": 1796842838814
+    },
+    {
+      "id": "mxgi2enelmkag",
+      "project": "pathfinder",
+      "type": "idea",
+      "priority": "soon",
+      "status": "open",
+      "title": "add charge bonus to attacks",
+      "notes": "",
+      "build": "",
+      "effort": "",
+      "area": "pathfinder",
+      "doneAt": 0,
+      "images": [],
+      "gallery": false,
+      "slot": "",
+      "created": 1796843231402,
+      "updated": 1796843231402
     }
   ],
   "notes": [
