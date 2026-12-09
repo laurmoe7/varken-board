@@ -1,6 +1,6 @@
 # Varken board
 
-_Updated 2026-12-09T19:16:35.822Z_
+_Updated 2026-12-09T19:17:00.171Z_
 
 ## 🐹 Pet Shopper (https://github.com/laurmoe7/pet-shopper)
 
@@ -153,10 +153,10 @@ _6 done._
 
 ### Soon
 
+- [ ] 💡 **make it so clicking cookie's speech bubble makes go away, but he flips you off** _(Pathfinder)_ _(doing)_ `mxghtzq61mmuv`
 - [ ] 💡 **add padding between these 2 chips** _(Pathfinder)_ _(doing)_ `mxghqj2l92m2r`
   - images: images/mxghqi0o8ilfx.jpg
 - [ ] 💡 **add charge bonus to attacks** _(Pathfinder)_ `mxgi2enelmkag`
-- [ ] 💡 **make it so clicking cookie's speech bubble makes go away, but he flips you off** _(Pathfinder)_ `mxghtzq61mmuv`
 - [ ] 💡 **animation for cookie where you gives you a middle finger. his wing gets bigger, like it's getting closer to you** _(Pathfinder)_ `mxghtliwxc3fz`
 - [ ] 💡 **exp numbers did not get exported properly?** _(Pathfinder)_ `mvikqbrnnxrw3`
 - [ ] 💡 **additional support for 3rd party publishers** _(medium)_ _(Pathfinder)_ `muxujlnznx4aw`
