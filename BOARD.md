@@ -1,6 +1,6 @@
 # Varken board
 
-_Updated 2026-12-09T18:11:59.753Z_
+_Updated 2026-12-09T18:31:50.370Z_
 
 ## 🐹 Pet Shopper (https://github.com/laurmoe7/pet-shopper)
 
@@ -153,7 +153,7 @@ _6 done._
 
 ### Soon
 
-- [ ] 💡 **archetypes for animal companions** _(Pathfinder)_ `mxgg3aqcve2im`
+- [ ] 💡 **archetypes for animal companions** _(Pathfinder)_ _(doing)_ `mxgg3aqcve2im`
   > https://www.d20pfsrd.com/classes/core-classes/druid/animal-companions/animal-companion-archetypes/
 - [ ] 💡 **power attack buffs are applying to companions it should not apply to, when you use it for yourself** _(Pathfinder)_ `mwmle6jyfjcac`
 - [ ] 💡 **exp numbers did not get exported properly?** _(Pathfinder)_ `mvikqbrnnxrw3`
