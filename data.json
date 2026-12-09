@@ -7320,6 +7320,24 @@
       "slot": "",
       "created": 1796843231402,
       "updated": 1796845037209
+    },
+    {
+      "id": "mxgj862wpoz0n",
+      "project": "pathfinder",
+      "type": "idea",
+      "priority": "soon",
+      "status": "open",
+      "title": "add the \"add weapon\" menu to the inventory as well.",
+      "notes": "there is some modifiers that are missing, such as silver. check on this.",
+      "build": "",
+      "effort": "",
+      "area": "pathfinder",
+      "doneAt": 0,
+      "images": [],
+      "gallery": false,
+      "slot": "",
+      "created": 1796845179848,
+      "updated": 1796845179848
     }
   ],
   "notes": [
