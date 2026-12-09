@@ -7326,7 +7326,7 @@
       "project": "pathfinder",
       "type": "idea",
       "priority": "soon",
-      "status": "open",
+      "status": "doing",
       "title": "add the \"add weapon\" menu to the inventory as well.",
       "notes": "there is some modifiers that are missing, such as silver. check on this.",
       "build": "",
@@ -7337,14 +7337,14 @@
       "gallery": false,
       "slot": "",
       "created": 1796845179848,
-      "updated": 1796845179848
+      "updated": 1796845731717
     },
     {
       "id": "mxgja1urauqp7",
       "project": "pathfinder",
       "type": "idea",
       "priority": "soon",
-      "status": "open",
+      "status": "doing",
       "title": "when a weapon has a modifier, such as keen, and it is a plus +1 as it has to be, don't upgrade it to a +2. it should be +1 keen",
       "notes": "",
       "build": "",
@@ -7355,7 +7355,7 @@
       "gallery": false,
       "slot": "",
       "created": 1796845267683,
-      "updated": 1796845267683
+      "updated": 1796845731139
     }
   ],
   "notes": [
