@@ -7210,6 +7210,24 @@
       "slot": "",
       "created": 1796839913748,
       "updated": 1796841105348
+    },
+    {
+      "id": "mxgh3nz9b1ku7",
+      "project": "pathfinder",
+      "type": "idea",
+      "priority": "soon",
+      "status": "open",
+      "title": "add checkbox for crit damage on damage rolls. talk it out first",
+      "notes": "",
+      "build": "",
+      "effort": "",
+      "area": "pathfinder",
+      "doneAt": 0,
+      "images": [],
+      "gallery": false,
+      "slot": "",
+      "created": 1796841610533,
+      "updated": 1796841610533
     }
   ],
   "notes": [
