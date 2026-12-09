@@ -7235,7 +7235,7 @@
       "type": "idea",
       "priority": "soon",
       "status": "open",
-      "title": "add way to see spell resistance",
+      "title": "add way to roll for spell resistance",
       "notes": "",
       "build": "",
       "effort": "",
@@ -7245,7 +7245,7 @@
       "gallery": false,
       "slot": "",
       "created": 1796842484225,
-      "updated": 1796842484225
+      "updated": 1796842507073
     }
   ],
   "notes": [
