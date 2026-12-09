@@ -1,6 +1,6 @@
 # Varken board
 
-_Updated 2026-12-09T18:46:19.466Z_
+_Updated 2026-12-09T18:54:34.675Z_
 
 ## 🐹 Pet Shopper (https://github.com/laurmoe7/pet-shopper)
 
@@ -153,7 +153,7 @@ _6 done._
 
 ### Soon
 
-- [ ] 💡 **add checkbox for crit damage on damage rolls. talk it out first** _(Pathfinder)_ `mxgh3nz9b1ku7`
+- [ ] 💡 **add checkbox for crit damage on damage rolls. talk it out first** _(Pathfinder)_ _(doing)_ `mxgh3nz9b1ku7`
 - [ ] 💡 **power attack buffs are applying to companions it should not apply to, when you use it for yourself** _(Pathfinder)_ `mwmle6jyfjcac`
 - [ ] 💡 **exp numbers did not get exported properly?** _(Pathfinder)_ `mvikqbrnnxrw3`
 - [ ] 💡 **additional support for 3rd party publishers** _(medium)_ _(Pathfinder)_ `muxujlnznx4aw`
