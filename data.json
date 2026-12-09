@@ -7246,6 +7246,26 @@
       "slot": "",
       "created": 1796842484225,
       "updated": 1796842521109
+    },
+    {
+      "id": "mxghqj2l92m2r",
+      "project": "pathfinder",
+      "type": "idea",
+      "priority": "soon",
+      "status": "open",
+      "title": "add padding between these 2 chips",
+      "notes": "",
+      "build": "",
+      "effort": "",
+      "area": "pathfinder",
+      "doneAt": 0,
+      "images": [
+        "mxghqi0o8ilfx"
+      ],
+      "gallery": false,
+      "slot": "",
+      "created": 1796842677261,
+      "updated": 1796842677261
     }
   ],
   "notes": [
@@ -7666,6 +7686,10 @@
     "mwgvcfgyzviqx": {
       "name": "image.png",
       "added": 1794688751703
+    },
+    "mxghqi0o8ilfx": {
+      "name": "image.png",
+      "added": 1796842675903
     }
   }
 }
