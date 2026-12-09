@@ -1,6 +1,6 @@
 # Varken board
 
-_Updated 2026-12-09T19:16:25.322Z_
+_Updated 2026-12-09T19:16:35.822Z_
 
 ## 🐹 Pet Shopper (https://github.com/laurmoe7/pet-shopper)
 
@@ -153,11 +153,11 @@ _6 done._
 
 ### Soon
 
+- [ ] 💡 **add padding between these 2 chips** _(Pathfinder)_ _(doing)_ `mxghqj2l92m2r`
+  - images: images/mxghqi0o8ilfx.jpg
 - [ ] 💡 **add charge bonus to attacks** _(Pathfinder)_ `mxgi2enelmkag`
 - [ ] 💡 **make it so clicking cookie's speech bubble makes go away, but he flips you off** _(Pathfinder)_ `mxghtzq61mmuv`
 - [ ] 💡 **animation for cookie where you gives you a middle finger. his wing gets bigger, like it's getting closer to you** _(Pathfinder)_ `mxghtliwxc3fz`
-- [ ] 💡 **add padding between these 2 chips** _(Pathfinder)_ `mxghqj2l92m2r`
-  - images: images/mxghqi0o8ilfx.jpg
 - [ ] 💡 **exp numbers did not get exported properly?** _(Pathfinder)_ `mvikqbrnnxrw3`
 - [ ] 💡 **additional support for 3rd party publishers** _(medium)_ _(Pathfinder)_ `muxujlnznx4aw`
   > such as everyman gaming llc, and paizo fans united. if something is 3rd party, mark it as such. examples include: shifting mind racial trait for kitsune, salawaan kitsune subrace. if a sheet already has these things filled in in a custom field, convert it to be a normal field like everything else.
