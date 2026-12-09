@@ -7180,18 +7180,18 @@
       "project": "pathfinder",
       "type": "idea",
       "priority": "soon",
-      "status": "open",
+      "status": "done",
       "title": "power attack buffs are applying to companions it should not apply to, when you use it for yourself",
       "notes": "",
       "build": "",
       "effort": "",
       "area": "pathfinder",
-      "doneAt": 0,
+      "doneAt": 1796842526560,
       "images": [],
       "gallery": false,
       "slot": "",
       "created": 1795034834350,
-      "updated": 1795034834350
+      "updated": 1796842526560
     },
     {
       "id": "mxgg3aqcve2im",
