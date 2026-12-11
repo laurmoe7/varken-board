@@ -7376,6 +7376,24 @@
       "slot": "",
       "created": 1796992140866,
       "updated": 1796992140866
+    },
+    {
+      "id": "mxj0tbfa0moko",
+      "project": "petshopper",
+      "type": "idea",
+      "priority": "soon",
+      "status": "open",
+      "title": "show to-do's marked as repeating forever and such on the calendar, not just the next one",
+      "notes": "",
+      "build": "",
+      "effort": "",
+      "area": "petshopper",
+      "doneAt": 0,
+      "images": [],
+      "gallery": false,
+      "slot": "",
+      "created": 1796995652374,
+      "updated": 1796995652374
     }
   ],
   "notes": [
