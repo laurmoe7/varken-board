@@ -1,6 +1,6 @@
 # Varken board
 
-_Updated 2026-12-11T13:27:44.648Z_
+_Updated 2026-12-11T15:04:04.386Z_
 
 ## 🐹 Pet Shopper (https://github.com/laurmoe7/pet-shopper)
 
@@ -175,6 +175,7 @@ _60 done._
 
 ### Soon
 
+- [ ] 💡 **part on the ui that tells you you can press "L" for feedback/bug reports. an icon or something** `mxj49ckxwjjak`
 - [ ] 💡 **add "fish shadow" while fishing.** `mxiyq1xe8uytp`
   > you can see the shadow of the fish that you will catch. maybe have a couple other fish shadows around the lure as well
   - images: images/mxiypm47c262m.jpg
