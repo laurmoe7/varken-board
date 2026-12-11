@@ -6692,18 +6692,18 @@
       "project": "goblingame",
       "type": "idea",
       "priority": "soon",
-      "status": "open",
+      "status": "done",
       "title": "add downside to dying.",
       "notes": "payment?",
       "build": "",
       "effort": "",
       "area": "",
-      "doneAt": 0,
+      "doneAt": 1796992056045,
       "images": [],
       "gallery": false,
       "slot": "",
       "created": 1794436180699,
-      "updated": 1794436180699
+      "updated": 1796992056045
     },
     {
       "id": "mwcp36mh68mqs",
