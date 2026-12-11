@@ -1,6 +1,6 @@
 # Varken board
 
-_Updated 2026-12-09T19:54:07.164Z_
+_Updated 2026-12-11T12:27:40.625Z_
 
 ## 🐹 Pet Shopper (https://github.com/laurmoe7/pet-shopper)
 
@@ -174,8 +174,6 @@ _60 done._
 
 ### Soon
 
-- [ ] 💡 **add downside to dying.** `mwcoyyfv1uqhu`
-  > payment?
 - [ ] 💡 **change shortcuts to agility?** `mw9y67z5irv95`
 - [ ] 💡 **add in earnable titles** `mw2dh57hjyhtf`
 - [ ] 💡 **make it so 2 rogues sitting next to each makes all mob's ignore them. like the RO "gangster's paradise" skill. could be something special to unlock.** `mw2bwckmh0r06`
@@ -204,5 +202,5 @@ _60 done._
 - [ ] 💡 **fun casino is dragon area** _(hard)_ `mvs4x8pmisglf`
 - [ ] 💡 **get quests from your mirror to yourself** _(medium)_ `mvochibjr99y7`
 
-_125 done._
+_126 done._
 
