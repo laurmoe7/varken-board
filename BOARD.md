@@ -1,6 +1,6 @@
 # Varken board
 
-_Updated 2026-12-11T12:28:45.678Z_
+_Updated 2026-12-11T12:29:07.838Z_
 
 ## 🐹 Pet Shopper (https://github.com/laurmoe7/pet-shopper)
 
@@ -174,6 +174,9 @@ _60 done._
 
 ### Soon
 
+- [ ] 💡 **add "fish shadow" while fishing.** `mxiyq1xe8uytp`
+  > you can see the shadow of the fish that you will catch. maybe have a couple other fish shadows around the lure as well
+  - images: images/mxiypm47c262m.jpg
 - [ ] 💡 **change shortcuts to agility?** `mw9y67z5irv95`
 - [ ] 💡 **add in earnable titles** `mw2dh57hjyhtf`
 - [ ] 💡 **make it so 2 rogues sitting next to each makes all mob's ignore them. like the RO "gangster's paradise" skill. could be something special to unlock.** `mw2bwckmh0r06`
