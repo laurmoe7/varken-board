@@ -7356,6 +7356,26 @@
       "slot": "",
       "created": 1796845267683,
       "updated": 1796846040923
+    },
+    {
+      "id": "mxiyq1xe8uytp",
+      "project": "goblingame",
+      "type": "idea",
+      "priority": "soon",
+      "status": "open",
+      "title": "add \"fish shadow\" while fishing.",
+      "notes": "you can see the shadow of the fish that you will catch. maybe have a couple other fish shadows around the lure as well",
+      "build": "",
+      "effort": "",
+      "area": "",
+      "doneAt": 0,
+      "images": [
+        "mxiypm47c262m"
+      ],
+      "gallery": false,
+      "slot": "",
+      "created": 1796992140866,
+      "updated": 1796992140866
     }
   ],
   "notes": [
