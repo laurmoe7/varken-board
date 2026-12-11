@@ -7394,6 +7394,24 @@
       "slot": "",
       "created": 1796995652374,
       "updated": 1796995652374
+    },
+    {
+      "id": "mxj49ckxwjjak",
+      "project": "goblingame",
+      "type": "idea",
+      "priority": "soon",
+      "status": "open",
+      "title": "part on the ui that tells you you can press \"L\" for feedback/bug reports. an icon or something",
+      "notes": "",
+      "build": "",
+      "effort": "",
+      "area": "",
+      "doneAt": 0,
+      "images": [],
+      "gallery": false,
+      "slot": "",
+      "created": 1797001439217,
+      "updated": 1797001439217
     }
   ],
   "notes": [
