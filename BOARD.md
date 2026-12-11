@@ -1,11 +1,12 @@
 # Varken board
 
-_Updated 2026-12-11T12:29:07.838Z_
+_Updated 2026-12-11T13:27:44.648Z_
 
 ## 🐹 Pet Shopper (https://github.com/laurmoe7/pet-shopper)
 
 ### Soon
 
+- [ ] 💡 **show to-do's marked as repeating forever and such on the calendar, not just the next one** `mxj0tbfa0moko`
 - [ ] 💡 **alert only mode for desktop, if you want to hide the pet but still get alerts** _(easy)_ `mvl4azzu1tx03`
 - [ ] 💡 **varken says good morning even if its not morning** _(Varken Board)_ `mvh2pyxscixsf`
 - [ ] 💡 **remove background sounds options on wander mode.** _(easy)_ `mv6d65gw8rdbv`
