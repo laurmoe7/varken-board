@@ -7400,18 +7400,18 @@
       "project": "goblingame",
       "type": "idea",
       "priority": "soon",
-      "status": "open",
+      "status": "done",
       "title": "part on the ui that tells you you can press \"L\" for feedback/bug reports. an icon or something",
       "notes": "",
       "build": "",
       "effort": "",
       "area": "",
-      "doneAt": 0,
+      "doneAt": 1797443247593,
       "images": [],
       "gallery": false,
       "slot": "",
       "created": 1797001439217,
-      "updated": 1797001439217
+      "updated": 1797443247593
     }
   ],
   "notes": [
