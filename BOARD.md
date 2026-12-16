@@ -1,6 +1,6 @@
 # Varken board
 
-_Updated 2026-12-11T15:04:04.386Z_
+_Updated 2026-12-16T17:47:33.308Z_
 
 ## 🐹 Pet Shopper (https://github.com/laurmoe7/pet-shopper)
 
@@ -175,7 +175,6 @@ _60 done._
 
 ### Soon
 
-- [ ] 💡 **part on the ui that tells you you can press "L" for feedback/bug reports. an icon or something** `mxj49ckxwjjak`
 - [ ] 💡 **add "fish shadow" while fishing.** `mxiyq1xe8uytp`
   > you can see the shadow of the fish that you will catch. maybe have a couple other fish shadows around the lure as well
   - images: images/mxiypm47c262m.jpg
@@ -207,5 +206,5 @@ _60 done._
 - [ ] 💡 **fun casino is dragon area** _(hard)_ `mvs4x8pmisglf`
 - [ ] 💡 **get quests from your mirror to yourself** _(medium)_ `mvochibjr99y7`
 
-_126 done._
+_127 done._
 
