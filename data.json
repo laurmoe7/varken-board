@@ -5867,18 +5867,18 @@
       "project": "goblingame",
       "type": "idea",
       "priority": "soon",
-      "status": "open",
+      "status": "done",
       "title": "some kind of error reporter when game crashes",
       "notes": "",
       "build": "",
       "effort": "",
       "area": "",
-      "doneAt": 0,
+      "doneAt": 1797877493180,
       "images": [],
       "gallery": false,
       "slot": "",
       "created": 1793759023782,
-      "updated": 1793759023782
+      "updated": 1797877493180
     },
     {
       "id": "mw21gq3wbb0by",
