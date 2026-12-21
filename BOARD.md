@@ -1,6 +1,6 @@
 # Varken board
 
-_Updated 2026-12-21T18:25:06.724Z_
+_Updated 2026-12-21T18:25:22.087Z_
 
 ## 🐹 Pet Shopper (https://github.com/laurmoe7/pet-shopper)
 
@@ -185,7 +185,6 @@ _60 done._
 - [ ] 💡 **improve hp bar over character** `mvtownh09tx6j`
 - [ ] 💡 **animation that plays while you have the map open** _(easy)_ `mvp1tv8b3b93l`
 - [ ] 💡 **sit emote. restore more hp while out of combat** _(easy)_ `mvokz95zhkfce`
-- [ ] 💡 **lights along paths, fireflies at night. not mobs, just firefly effect.** `mvl92e3dcl80x`
 - [ ] 💡 **exploration items, think wod leveling experience** _(medium)_ `mvl4yt31a8dg1`
 
 ### Someday
@@ -195,5 +194,5 @@ _60 done._
 - [ ] 💡 **fun casino is dragon area** _(hard)_ `mvs4x8pmisglf`
 - [ ] 💡 **get quests from your mirror to yourself** _(medium)_ `mvochibjr99y7`
 
-_131 done._
+_132 done._
 
