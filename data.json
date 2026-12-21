@@ -5885,18 +5885,18 @@
       "project": "goblingame",
       "type": "idea",
       "priority": "soon",
-      "status": "open",
+      "status": "done",
       "title": "playing in windowed mode causes random freezes",
       "notes": "",
       "build": "",
       "effort": "",
       "area": "",
-      "doneAt": 0,
+      "doneAt": 1797877487066,
       "images": [],
       "gallery": false,
       "slot": "",
       "created": 1793792037164,
-      "updated": 1793801844993
+      "updated": 1797877487066
     },
     {
       "id": "mw221hvdxr9p2",
