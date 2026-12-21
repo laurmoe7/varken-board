@@ -4407,18 +4407,18 @@
       "project": "goblingame",
       "type": "idea",
       "priority": "soon",
-      "status": "open",
+      "status": "done",
       "title": "lights along paths, fireflies at night. not mobs, just firefly effect.",
       "notes": "",
       "build": "",
       "effort": "",
       "area": "",
-      "doneAt": 0,
+      "doneAt": 1797877516748,
       "images": [],
       "gallery": false,
       "slot": "",
       "created": 1792776880345,
-      "updated": 1792776903863
+      "updated": 1797877516748
     },
     {
       "id": "mvlcjygp596ho",
