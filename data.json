@@ -5687,18 +5687,18 @@
       "project": "goblingame",
       "type": "idea",
       "priority": "soon",
-      "status": "open",
+      "status": "done",
       "title": "Co-op test with friends: when a friend can't see a mob's name or health bar, write down",
       "notes": "- which mob, and where\n- whether it stays missing or comes back after a few seconds\n- whether clicking it (targeting it) brings it back\n- whether that friend loaded in somewhere else before joining me\n- take a screenshot from their screen if they can (L in the game)",
       "build": "",
       "effort": "",
       "area": "",
-      "doneAt": 0,
+      "doneAt": 1797877497885,
       "images": [],
       "gallery": false,
       "slot": "",
       "created": 1793661269221,
-      "updated": 1793661269221
+      "updated": 1797877497885
     },
     {
       "id": "mvzvo29mzm4if",
